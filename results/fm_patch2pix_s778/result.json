@@ -1,0 +1,31 @@
+{
+  "model": "fm_patch2pix_s778",
+  "group": "FEAT",
+  "stage": "S-train",
+  "metric": "cells_within_3px",
+  "value": 0.9874336123466492,
+  "baseline": 0.04376717284321785,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.2438
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-30 11:07:21",
+  "extra": {
+    "params": 2125749,
+    "data": "KITTI Object images, synthetic homographies",
+    "light_reimplementation": true,
+    "seed": 778,
+    "bs": 8,
+    "simple_reference": 0.04376717284321785,
+    "train_min": 5.5,
+    "peak_vram_gb": 0.75,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 2.6591066837310793,
+  "last10_loss": 0.8017869379123052,
+  "steps": 6000,
+  "gpu_h": 0.092,
+  "end": "2026-12-30 11:12:51"
+}

@@ -10,7 +10,7 @@ Part of the Physical AI Spider Grid (PAI-SG) of the Statera Working Group. **S l
 
 | item | function (Taxonomy) | learning paradigm | evidence_level | S verdict (seed 777) | value (seed 777) | seeds passed |
 |---|---|---|---|---|---|---|
-| Patch2Pix | `representation.local_feature_matching` | supervised (synthetic homographies) | from_scratch, S budget | pass | 0.988 | 1 / 1 |
+| Patch2Pix | `representation.local_feature_matching` | supervised (synthetic homographies) | from_scratch, S budget | pass | 0.988 | 2 / 2 |
 
 ## Method
 
@@ -29,6 +29,9 @@ Value: share of all co-visible 8x8 cells matched within 3 px.
 | seed | run | value | reference | minimum | loss first 10 % -> last 10 % | S verdict |
 |---|---|---|---|---|---|---|
 | 777 | `fm_patch2pix` | 0.988 | 0.044 | 0.244 | 2.635 -> 0.807 | pass |
+| 778 | `fm_patch2pix_s778` | 0.987 | 0.044 | 0.244 | 2.659 -> 0.802 | pass |
+
+All 2 finished seeds: mean 0.987, range 0.987 - 0.988 (failed runs included).
 
 ![training loss](curve.png)
 
