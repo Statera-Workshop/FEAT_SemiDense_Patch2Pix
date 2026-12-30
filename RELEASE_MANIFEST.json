@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "fm_patch2pix_model.pth",
+      "run": "fm_patch2pix",
+      "sha256": "18acfd48d64cfb9ea497c76326ade472bbe69cabc67926f6291e8670bfb72333",
+      "mb": 8.5
+    }
+  ]
+}
